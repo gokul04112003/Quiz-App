@@ -16,9 +16,10 @@ await build({
 })
 
 const html = await readFile('index.html', 'utf8')
+const basePath = (process.env.BASE_PATH || '/').replace(/\/?$/, '/')
 const productionHtml = html
-  .replace('/src/main.jsx', '/assets/app.js')
-  .replace('</head>', '    <link rel="stylesheet" href="/assets/app.css" />\n  </head>')
+  .replace('/src/main.jsx', `${basePath}assets/app.js`)
+  .replace('</head>', `    <link rel="stylesheet" href="${basePath}assets/app.css" />\n  </head>`)
   .replace('<link rel="icon" type="image/svg+xml" href="/vite.svg" />', '')
 await writeFile('dist/index.html', productionHtml)
 await cp('public', 'dist', { recursive: true })
