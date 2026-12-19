@@ -1,0 +1,92 @@
+[
+  {
+    "id": "js1",
+    "question": "Which keyword declares a block-scoped variable?",
+    "options": { "A": "var", "B": "let", "C": "function", "D": "return" },
+    "correctAnswer": "B",
+    "explanation": "The let keyword declares a block-scoped variable.",
+    "concept": "Variables",
+    "example": "let count = 0;"
+  },
+  {
+    "id": "js2",
+    "question": "Which value has the JavaScript type 'object'?",
+    "options": { "A": "42", "B": "true", "C": "null", "D": "'hello'" },
+    "correctAnswer": "C",
+    "explanation": "Although null represents no value, typeof null returns 'object' for historical reasons.",
+    "concept": "Data Types",
+    "example": "typeof null === 'object'"
+  },
+  {
+    "id": "js3",
+    "question": "What does the strict equality operator === compare?",
+    "options": { "A": "Only values", "B": "Only types", "C": "Both value and type", "D": "Neither value nor type" },
+    "correctAnswer": "C",
+    "explanation": "The === operator compares both value and type without converting either operand.",
+    "concept": "Operators",
+    "example": "5 === '5' // false"
+  },
+  {
+    "id": "js4",
+    "question": "Which syntax defines an arrow function?",
+    "options": { "A": "function => {}", "B": "(x) => x * 2", "C": "arrow(x) {}", "D": "func(x) => {}" },
+    "correctAnswer": "B",
+    "explanation": "Arrow functions use parentheses for parameters followed by => and an expression or block.",
+    "concept": "Functions",
+    "example": "const double = x => x * 2;"
+  },
+  {
+    "id": "js5",
+    "question": "Which array method creates a new array by transforming every item?",
+    "options": { "A": "forEach", "B": "filter", "C": "map", "D": "find" },
+    "correctAnswer": "C",
+    "explanation": "map calls a function for each item and returns a new array containing the transformed values.",
+    "concept": "Arrays",
+    "example": "[1, 2].map(n => n * 2)"
+  },
+  {
+    "id": "js6",
+    "question": "How do you access the name property of an object called user?",
+    "options": { "A": "user.name", "B": "user->name", "C": "user::name", "D": "user[name]" },
+    "correctAnswer": "A",
+    "explanation": "Dot notation accesses an object's property with user.name.",
+    "concept": "Objects",
+    "example": "const user = { name: 'Ada' }; user.name"
+  },
+  {
+    "id": "js7",
+    "question": "Which method selects the first element matching a CSS selector?",
+    "options": { "A": "document.find()", "B": "document.querySelector()", "C": "document.select()", "D": "document.getElement()" },
+    "correctAnswer": "B",
+    "explanation": "querySelector returns the first element that matches a valid CSS selector.",
+    "concept": "DOM Manipulation",
+    "example": "document.querySelector('#title')"
+  },
+  {
+    "id": "js8",
+    "question": "What does a Promise represent?",
+    "options": { "A": "A synchronous loop", "B": "A future result of an asynchronous operation", "C": "A CSS selector", "D": "An immutable array" },
+    "correctAnswer": "B",
+    "explanation": "A Promise represents the eventual completion or failure of an asynchronous operation.",
+    "concept": "Promises",
+    "example": "fetch('/api/data').then(response => response.json())"
+  },
+  {
+    "id": "js9",
+    "question": "Which keyword pauses an async function until a Promise resolves?",
+    "options": { "A": "wait", "B": "pause", "C": "await", "D": "yield" },
+    "correctAnswer": "C",
+    "explanation": "await pauses the async function and resumes when the awaited Promise settles.",
+    "concept": "Async/Await",
+    "example": "const data = await fetch('/api/data');"
+  },
+  {
+    "id": "js10",
+    "question": "Which ES6 feature allows extracting values from arrays or objects?",
+    "options": { "A": "Destructuring", "B": "Hoisting", "C": "Coercion", "D": "Currying" },
+    "correctAnswer": "A",
+    "explanation": "Destructuring extracts values from arrays or object properties into named variables.",
+    "concept": "ES6 Features",
+    "example": "const { name } = user;"
+  }
+]

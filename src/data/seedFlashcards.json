@@ -1,0 +1,211 @@
+[
+  {
+    "id": "seed-gk-01",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra",
+    "explanation": "Canberra is Australia's capital city. Sydney and Melbourne are major Australian cities, but neither is the capital.",
+    "topic": "Countries and Capitals",
+    "difficulty": "Easy",
+    "concept": "Countries and Capitals",
+    "example": "Australia — Canberra",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-02",
+    "question": "Which planet is known as the Red Planet?",
+    "answer": "Mars",
+    "explanation": "Mars appears reddish because its surface contains iron oxide, commonly known as rust.",
+    "topic": "Space and Astronomy",
+    "difficulty": "Easy",
+    "concept": "Space and Astronomy",
+    "example": "Mars — the Red Planet",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-03",
+    "question": "What is the largest ocean on Earth?",
+    "answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean is the largest and deepest ocean on Earth.",
+    "topic": "World Geography",
+    "difficulty": "Easy",
+    "concept": "World Geography",
+    "example": "Pacific Ocean — largest and deepest",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-04",
+    "question": "Who discovered penicillin?",
+    "answer": "Alexander Fleming",
+    "explanation": "He discovered penicillin in 1928, which became one of the first widely used antibiotics.",
+    "topic": "Inventions and Discoveries",
+    "difficulty": "Medium",
+    "concept": "Inventions and Discoveries",
+    "example": "Penicillin — Alexander Fleming, 1928",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-05",
+    "question": "What is the national animal of India?",
+    "answer": "Bengal Tiger",
+    "explanation": "The Bengal Tiger is India's national animal and symbolizes strength and wildlife conservation.",
+    "topic": "General Knowledge",
+    "difficulty": "Easy",
+    "concept": "National Symbols",
+    "example": "India — Bengal Tiger",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-06",
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "answer": "Carbon dioxide (CO₂)",
+    "explanation": "Plants absorb carbon dioxide and use sunlight and water to produce glucose and release oxygen.",
+    "topic": "General Science",
+    "difficulty": "Easy",
+    "concept": "Photosynthesis",
+    "example": "Carbon dioxide + water + sunlight → glucose + oxygen",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-07",
+    "question": "Who was the first person to walk on the Moon?",
+    "answer": "Neil Armstrong",
+    "explanation": "He became the first human to walk on the Moon during NASA's Apollo 11 mission in 1969.",
+    "topic": "Space and Astronomy",
+    "difficulty": "Easy",
+    "concept": "Space Missions",
+    "example": "Apollo 11 — Neil Armstrong, 1969",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-08",
+    "question": "What is the currency of Japan?",
+    "answer": "Japanese Yen (JPY)",
+    "explanation": "The Yen is the official currency of Japan.",
+    "topic": "Countries and Capitals",
+    "difficulty": "Easy",
+    "concept": "Countries and Capitals",
+    "example": "Japan — Japanese Yen",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-09",
+    "question": "Which is the largest continent?",
+    "answer": "Asia",
+    "explanation": "Asia is the world's largest continent by land area and population.",
+    "topic": "World Geography",
+    "difficulty": "Easy",
+    "concept": "Continents",
+    "example": "Asia — largest continent",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-10",
+    "question": "What does CPU stand for?",
+    "answer": "Central Processing Unit",
+    "explanation": "The CPU executes instructions and performs calculations, acting as the main processing component of a computer.",
+    "topic": "Computer Knowledge",
+    "difficulty": "Easy",
+    "concept": "Computer Knowledge",
+    "example": "CPU — Central Processing Unit",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-11",
+    "question": "Which organ pumps blood throughout the human body?",
+    "answer": "Heart",
+    "explanation": "The heart circulates blood through blood vessels, supplying oxygen and nutrients throughout the body.",
+    "topic": "General Science",
+    "difficulty": "Easy",
+    "concept": "Human Biology",
+    "example": "Heart — circulatory pump",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-12",
+    "question": "Who wrote the Indian national anthem?",
+    "answer": "Rabindranath Tagore",
+    "explanation": "He composed Jana Gana Mana, which was officially adopted as India's national anthem in 1950.",
+    "topic": "Famous Personalities",
+    "difficulty": "Medium",
+    "concept": "Famous Personalities",
+    "example": "Jana Gana Mana — Rabindranath Tagore",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-13",
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au",
+    "explanation": "Au comes from the Latin word Aurum, meaning gold.",
+    "topic": "Inventions and Discoveries",
+    "difficulty": "Medium",
+    "concept": "Chemistry",
+    "example": "Gold — Au from Aurum",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-14",
+    "question": "Which is the smallest prime number?",
+    "answer": "2",
+    "explanation": "A prime number has exactly two positive factors: 1 and itself. Two is the smallest and only even prime number.",
+    "topic": "General Science",
+    "difficulty": "Easy",
+    "concept": "Mathematics",
+    "example": "2 — smallest and only even prime",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-15",
+    "question": "Where is the headquarters of the United Nations?",
+    "answer": "New York City, USA",
+    "explanation": "The UN headquarters is located in Manhattan, New York.",
+    "topic": "World Organizations",
+    "difficulty": "Medium",
+    "concept": "World Organizations",
+    "example": "United Nations — New York City",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-16",
+    "question": "Which sport is associated with Wimbledon?",
+    "answer": "Tennis",
+    "explanation": "Wimbledon is one of the four prestigious Grand Slam tennis tournaments.",
+    "topic": "Sports Knowledge",
+    "difficulty": "Easy",
+    "concept": "Sports Knowledge",
+    "example": "Wimbledon — tennis",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-17",
+    "question": "What is the SI unit of force?",
+    "answer": "Newton (N)",
+    "explanation": "One Newton is the force required to accelerate a one-kilogram mass at one metre per second squared.",
+    "topic": "General Science",
+    "difficulty": "Medium",
+    "concept": "Physics",
+    "example": "Force — Newton (N)",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-18",
+    "question": "Who is known as the Missile Man of India?",
+    "answer": "Dr. A. P. J. Abdul Kalam",
+    "explanation": "He made significant contributions to India's missile and aerospace programmes.",
+    "topic": "Famous Personalities",
+    "difficulty": "Easy",
+    "concept": "Famous Personalities",
+    "example": "A. P. J. Abdul Kalam — Missile Man of India",
+    "custom": true
+  },
+  {
+    "id": "seed-gk-19",
+    "question": "What does AI stand for?",
+    "answer": "Artificial Intelligence",
+    "explanation": "AI enables computers and machines to perform tasks that typically require human intelligence, such as learning, reasoning and problem-solving.",
+    "topic": "Artificial Intelligence",
+    "difficulty": "Easy",
+    "concept": "Artificial Intelligence",
+    "example": "AI — Artificial Intelligence",
+    "custom": true
+  }
+]
